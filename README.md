@@ -16,9 +16,10 @@ This project is developed according to online course Mastering Microcontroller: 
 - configures CH4 (PA3) to toggle itself with 4000 Hz frequency
 
 ### How to calculate required toggling frequency
-We need to toggle pin every CCR and signal frequency match
-2 toggles = 1 full period
-Here is an example for CH1 (500 Hz), it is equal to 1000 ticks
+We need to toggle pin every CCR and signal frequency match.
+
+2 toggles = 1 full period.
+Here is an example for CH1 (500 Hz), it is equal to 1000 ticks.
 ```bash
 step = TIM_CLK / (2 * target_freq);
 step = 1000000 / (2 * 500);
